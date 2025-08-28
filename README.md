@@ -1,7 +1,7 @@
 <h1>Projeto: Jogo clássico da cobrinha</h1>
 
 <h2>📌 Sobre o Projeto</h2>
-<p>Projeto jogo da cobrinha, desenvolvido para praticar JavaScript</p>
+<p>Projeto jogo da cobrinha, desenvolvido para praticar JavaScript.</p>
 
 <h3>💻<a href="https://deangelleses.github.io/jogo_da_cobrinha-HTML-JavaScript/" target="_blank"> Acessar Site do Projeto Aqui</a></h3>
 
